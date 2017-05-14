@@ -1,5 +1,3 @@
-# Strategy goals
-
 These are the things Lenny should be able to do:
 
 * Place loan orders on Poloniex
@@ -27,4 +25,4 @@ These are the things Lenny should be able to do:
 * To do this, the bot needs to spread into multiple lending orders.
   - When you have a lot of orders, chances are higher that one of them will expire very soon, so when rates are high, so there will be more money available to invest at any given time, and since we can specify the duration, therefore we can benefit more from 
   - When the market goes up fast, you want to benifit from the upswing, and have orders with higher rates as well as lower rates in the book at the same time.
-  - Q: How to decide the order size? Based upon 
+  - Q: How to decide the order size?
